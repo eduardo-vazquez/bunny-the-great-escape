@@ -2,7 +2,7 @@
 
 A 3D browser game built with Three.js, JavaScript, and original Blender scenes. Guide Bunny through five rooms and find a way out.
 
-The project is intended for deployment on Netlify.
+**Live demo:** [bunny.eduardo-vazquez.com](https://bunny.eduardo-vazquez.com/)
 
 ## Play
 
@@ -32,7 +32,7 @@ Three.js and `GLTFLoader` are loaded from jsDelivr, so an internet connection is
 
 Un juego 3D para navegador creado con Three.js, JavaScript y escenarios modelados en Blender. Guía a Bunny por cinco habitaciones y encuentra la salida.
 
-El proyecto está pensado para publicarse en Netlify.
+**Demo:** [bunny.eduardo-vazquez.com](https://bunny.eduardo-vazquez.com/)
 
 ## Cómo jugar
 
